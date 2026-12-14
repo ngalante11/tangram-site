@@ -1,6 +1,26 @@
 {
   "redirects": [
     {
+      "source": "/terms",
+      "destination": "https://app.gettangram.com/terms.html",
+      "permanent": true
+    },
+    {
+      "source": "/terms.html",
+      "destination": "https://app.gettangram.com/terms.html",
+      "permanent": true
+    },
+    {
+      "source": "/privacy",
+      "destination": "/privacy.html",
+      "permanent": true
+    },
+    {
+      "source": "/pricing",
+      "destination": "https://app.gettangram.com/pricing",
+      "permanent": false
+    },
+    {
       "source": "/sarah",
       "destination": "https://app.gettangram.com/signup?ref=sarah",
       "permanent": false
